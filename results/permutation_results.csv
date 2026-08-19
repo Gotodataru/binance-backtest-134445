@@ -1,0 +1,56 @@
+observed,observed_n_trades,p_value,n_perm_valid,null_mean,null_std,strategy,symbol,timeframe,params,group
+2.1715,579,0.0019960079840319,500,-1.0721232,0.8682069829837583,DipBuying,USTCUSDT,1h,"{'down_days': 3, 'rsi_filter': 50}",top15
+2.7154,465,0.0019960079840319,500,-0.3590937999999999,0.5547843736277726,PivotBounce,LAZIOUSDT,1h,"{'lookback': 10, 'buffer': 0.005}",top15
+2.0439,161,0.0059880239520958,500,0.0932504,0.7708839733058666,TripleEMA,CAKEUSDT,1h,"{'fast': 5, 'slow': 89, 'mid': 34}",top15
+2.4007,440,0.0019960079840319,500,-0.6059728,0.504696641617675,VWAPreversion,PSGUSDT,1h,{'deviation': 1},top15
+2.4303,38,0.0019960079840319,500,-0.117699,0.8044827518468,HVreversion,IOTAUSDT,4h,"{'period': 10, 'threshold': 1.5}",top15
+2.6737,422,0.0019960079840319,500,-0.6219246,0.5101312513607063,BollingerBandsReversion,PSGUSDT,1h,"{'period': 10, 'std': 1.5}",top15
+2.3418,17,0.0059880239520958,500,0.2248648,0.795928543903886,RSIreversion,CRVUSDT,4h,"{'period': 9, 'oversold': 20, 'overbought': 65}",top15
+2.1212,51,0.0019960079840319,500,-0.0917268,0.7508590499433033,TripleScreen,JSTUSDT,1h,"{'rsi_os': 40, 'long_ema': 100, 'rsi_ob': 60}",top15
+2.2534,46,0.0019960079840319,500,-0.2160464,0.7783101141107187,PostLiquidationBounce,CVCUSDT,1d,"{'hold_bars': 12, 'drop_pct': 0.05}",top15
+1.9163,171,0.0139720558882235,500,0.1078907999999999,0.7902607098643839,EMAVolumecombo,CAKEUSDT,1h,"{'ema_period': 100, 'vol_mult': 1.5}",top15
+2.0895,160,0.0059880239520958,500,0.1723432,0.7159944949046466,EMAcrossover,CAKEUSDT,1h,"{'fast': 8, 'slow': 55}",top15
+1.6217,378,0.0019960079840319,500,-0.2497672,0.5689640077581006,WilliamsRreversion,LAZIOUSDT,1h,"{'period': 10, 'oversold': -85, 'overbought': -20}",top15
+2.4297,177,0.0159680638722554,500,0.9664026,0.6360298877987103,VWAPcrossover,PAXGUSDT,4h,{'deviation': 1.5},top15
+2.3154,103,0.0079840319361277,500,0.1966293999999999,0.7643353237654532,MACrossMACD,CAKEUSDT,1h,"{'ema_fast': 13, 'ema_slow': 55, 'macd_signal_confirm': True}",top15
+1.9824,22,0.0039920159680638,500,0.3004492,0.7580285159407659,BBRSIcombo,CRVUSDT,4h,"{'bb_period': 20, 'std': 2, 'rsi_period': 14, 'rsi_os': 30}",top15
+2.4795,19,0.0019960079840319,500,-0.0389932,0.7727973733869442,HVreversion,LUNCUSDT,4h,"{'period': 10, 'threshold': 2}",hvreversion_claim
+2.4315,105,0.0019960079840319,500,0.1447164,0.6344209300858855,HVreversion,BATUSDT,4h,"{'period': 20, 'threshold': 1}",hvreversion_claim
+2.4303,38,0.0019960079840319,500,-0.117699,0.8044827518468,HVreversion,IOTAUSDT,4h,"{'period': 10, 'threshold': 1.5}",hvreversion_claim
+2.3657,18,0.0019960079840319,500,-0.1682514,0.8726823979765148,PostLiquidationBounce,CVCUSDT,1d,"{'hold_bars': 24, 'drop_pct': 0.08}",crypto_real
+2.3657,18,0.0019960079840319,500,-0.1682514,0.8726823979765148,PostLiquidationBounce,CVCUSDT,1d,"{'hold_bars': 12, 'drop_pct': 0.08}",crypto_real
+2.3657,18,0.0019960079840319,500,-0.1682514,0.8726823979765148,PostLiquidationBounce,CVCUSDT,1d,"{'hold_bars': 8, 'drop_pct': 0.08}",crypto_real
+2.3094,13,0.0179640718562874,500,0.7838596,0.6439073783144902,BTCDominanceRegime,PAXGUSDT,1d,{'ema_period': 100},crypto_real
+1.6233,11,0.1197604790419161,500,0.7553162,0.6980770071256895,BTCDominanceRegime,ZECUSDT,1d,{'ema_period': 100},crypto_real
+1.4432,63,0.0279441117764471,500,0.0380344,0.7967026186831822,BTCDominanceRegime,CAKEUSDT,4h,{'ema_period': 200},crypto_real
+1.3492,92,0.0033222591362126,300,0.1006416666666666,0.2556190859408237,RSIreversion,LAZIOUSDT,1h,"{'period': 7, 'oversold': 35, 'overbought': 80}",rsi_845_claim
+2.4082,10,0.0498338870431893,300,1.2446173333333332,0.7217757251618324,RSIreversion,PAXGUSDT,4h,"{'period': 9, 'oversold': 20, 'overbought': 80}",rsi_845_claim
+1.5197,21,0.0166112956810631,300,0.2070873333333333,0.6612339276732723,RSIreversion,JSTUSDT,1h,"{'period': 14, 'oversold': 20, 'overbought': 75}",rsi_845_claim
+1.5814,53,0.0199335548172757,300,0.293114,0.615269294160966,RSIreversion,BATUSDT,4h,"{'period': 9, 'oversold': 35, 'overbought': 65}",rsi_845_claim
+1.2098,53,0.1794019933554817,300,0.5307533333333333,0.769125502777162,RSIreversion,DASHUSDT,4h,"{'period': 9, 'oversold': 35, 'overbought': 65}",rsi_845_claim
+1.0611,11,0.0033222591362126,300,-0.3751223333333333,0.6643999566033667,RSIreversion,FIDAUSDT,4h,"{'period': 21, 'oversold': 30, 'overbought': 65}",rsi_845_claim
+1.4834,17,0.0598006644518272,300,0.2401126666666666,0.8608329783643024,RSIreversion,ZENUSDT,4h,"{'period': 9, 'oversold': 20, 'overbought': 65}",rsi_845_claim
+1.2783,60,0.0299003322259136,300,0.0034906666666666,0.6723575727588871,RSIreversion,COMPUSDT,1h,"{'period': 14, 'oversold': 30, 'overbought': 65}",rsi_845_claim
+1.0773,249,0.0033222591362126,300,-0.4788856666666667,0.4870526137505291,RSIreversion,PSGUSDT,1h,"{'period': 7, 'oversold': 35, 'overbought': 65}",rsi_845_claim
+1.0233,10,0.1727574750830564,300,0.280539,0.7608505242461666,RSIreversion,CAKEUSDT,4h,"{'period': 21, 'oversold': 30, 'overbought': 65}",rsi_845_claim
+1.1156,18,0.0099667774086378,300,-0.1733926666666666,0.6294663444640142,RSIreversion,FLOKIUSDT,4h,"{'period': 9, 'oversold': 20, 'overbought': 75}",rsi_845_claim
+1.0048,264,0.0897009966777408,300,0.2599133333333333,0.5649887116473116,RSIreversion,AAVEUSDT,1h,"{'period': 7, 'oversold': 35, 'overbought': 65}",rsi_845_claim
+1.0938,19,0.0365448504983388,300,-0.2008273333333333,0.795164530387405,RSIreversion,JTOUSDT,1h,"{'period': 14, 'oversold': 20, 'overbought': 65}",rsi_845_claim
+1.5146,22,0.3554817275747508,300,1.17156,0.838504805909503,RSIreversion,PAXGUSDT,4h,"{'period': 14, 'oversold': 35, 'overbought': 65}",rsi_845_claim
+1.1962,39,0.0664451827242525,300,0.0949226666666666,0.8291780128252852,RSIreversion,RSRUSDT,4h,"{'period': 7, 'oversold': 25, 'overbought': 70}",rsi_845_claim
+1.0539,31,0.0033222591362126,300,-0.1633226666666666,0.7145022016431362,RSIreversion,VTHOUSDT,1h,"{'period': 21, 'oversold': 30, 'overbought': 65}",rsi_845_claim
+3.7085,12,0.0033222591362126,300,1.5319273333333334,0.7311939487711558,RSIreversion,PAXGUSDT,4h,"{'period': 14, 'oversold': 30, 'overbought': 80}",rsi_845_claim
+1.4379,11,0.0265780730897009,300,0.013236,0.6945476049707944,RSIreversion,QNTUSDT,1h,"{'period': 14, 'oversold': 20, 'overbought': 70}",rsi_845_claim
+1.5034,19,0.0166112956810631,300,-0.1371933333333333,0.7471404908196465,RSIreversion,FLOKIUSDT,1h,"{'period': 21, 'oversold': 25, 'overbought': 65}",rsi_845_claim
+1.2681,63,0.0232558139534883,300,0.410388,0.386838376141768,RSIreversion,BATUSDT,1h,"{'period': 9, 'oversold': 30, 'overbought': 80}",rsi_845_claim
+1.2164,17,0.0631229235880398,300,0.0223283333333333,0.698026669235416,RSIreversion,USTCUSDT,4h,"{'period': 9, 'oversold': 20, 'overbought': 65}",rsi_845_claim
+1.3474,189,0.0365448504983388,300,0.3097393333333333,0.5373195231761286,RSIreversion,CRVUSDT,1h,"{'period': 9, 'oversold': 35, 'overbought': 65}",rsi_845_claim
+1.3861,16,0.0332225913621262,300,-0.0486646666666666,0.7731418906545479,RSIreversion,CFXUSDT,1h,"{'period': 14, 'oversold': 20, 'overbought': 70}",rsi_845_claim
+3.0623,13,0.0099667774086378,300,1.846220333333333,0.5276524187567881,RSIreversion,PAXGUSDT,4h,"{'period': 14, 'oversold': 35, 'overbought': 80}",rsi_845_claim
+1.819,20,0.0033222591362126,300,-0.1342496666666666,0.7290884748093943,RSIreversion,VICUSDT,4h,"{'period': 9, 'oversold': 20, 'overbought': 65}",rsi_845_claim
+2.0391,5,0.13924050632911392,157,1.3986031847133757,0.6424792565409398,FearGreed,ZECUSDT,1h,"{'fear_threshold': 30, 'greed_threshold': 70}",feargreed_claim
+1.9526,5,0.24050632911392406,157,1.4159573248407642,0.5342396620048773,FearGreed,PAXGUSDT,1h,"{'fear_threshold': 30, 'greed_threshold': 70}",feargreed_claim
+2.2366,5,0.09433962264150944,158,1.3777069620253164,0.6493618890312348,FearGreed,ZECUSDT,4h,"{'fear_threshold': 30, 'greed_threshold': 70}",feargreed_claim
+2.0511,5,0.27044025157232704,158,1.511301265822785,0.577594053274568,FearGreed,PAXGUSDT,4h,"{'fear_threshold': 30, 'greed_threshold': 70}",feargreed_claim
+2.0054,5,0.16666666666666666,155,1.3990670967741936,0.6611757379103144,FearGreed,ZECUSDT,1d,"{'fear_threshold': 30, 'greed_threshold': 70}",feargreed_claim
+1.769,5,0.3525641025641026,155,1.4201109677419352,0.534723552159943,FearGreed,PAXGUSDT,1d,"{'fear_threshold': 30, 'greed_threshold': 70}",feargreed_claim

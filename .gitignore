@@ -1,0 +1,48 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Данные — слишком большие для GitHub.
+# ИСКЛЮЧЕНИЕ: all_results.parquet (6 МБ) публикуется намеренно — в видео
+# обещано, что все 134 445 результатов открыты и их можно перепроверить.
+results/*.parquet
+!results/all_results.parquet
+results/charts/
+*.duckdb
+
+# Всё, что относится к производству видео (не к бэктесту) — в паблик
+# репозиторий не идёт вообще. Здесь только бэктест + данные + результаты,
+# которые подтверждают цифры из видео.
+infographic/
+generate_charts.py
+generate_charts_extra.py
+generate_strategy_overview.py
+video/
+audio/
+previu/
+# промежуточные wav озвучки и бэкапы выравнивания
+**/_raw_before_normalize/
+**/_backup_chunked_final/
+**/_voice_ab/
+
+# Личное — не для публики
+SCENARIO_VIDEO.md
+PROGRESS.md
+TZ.md
+generate_thumbnail.py
+results/charts/thumbnail_bg.png
+# план ещё не снятого видео про ICT/Smart Money — не публикуем, чтобы
+# идею не увели до выхода ролика
+video2.md
+# черновые рабочие заметки
+запуск.txt
+
+# OS
+.DS_Store
+Thumbs.db
